@@ -854,5 +854,211 @@
     "cards": [
       "Two of Cups (Reversed)"
     ]
+  },
+  {
+    "id": "2026-12-07-reel-pile",
+    "type": "reel",
+    "publish_at": "2026-12-07T23:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "Guidance is always here when you need to pause and reflect. Take what resonates and leave the rest behind.\n\nTarot is for reflection and entertainment purposes only.\n\n#tarotreading #intuition #mindfulness #innerwork #spiritualgrowth #gentleguidance #selfreflection #tarot #tarotcards #tarotcommunity #spirituality #cardoftheday",
+    "media": [
+      "media/2026-12-07-reel-pile.mp4"
+    ],
+    "cards": [
+      "Three of Cups",
+      "The Moon",
+      "Queen of Swords (Reversed)"
+    ]
+  },
+  {
+    "id": "2026-12-07-story",
+    "type": "story",
+    "publish_at": "2026-12-07T13:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "",
+    "media": [
+      "media/2026-12-07-story.jpg"
+    ],
+    "cards": [
+      "King of Swords"
+    ]
+  },
+  {
+    "id": "2026-12-08-post",
+    "type": "carousel",
+    "publish_at": "2026-12-08T17:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "The Two of Wands gently reminds you that your choices shape your journey. Pause, reflect, and step forward with intention.\n\nTarot is for reflection and entertainment purposes only.\n\n#tarotreading #twoofwands #tarotguidance #mindfulliving #personalgrowth #tarotcommunity #intutiveguidance #dailyreflection #tarot #tarotcards #spirituality #cardoftheday",
+    "media": [
+      "media/2026-12-08-post-1.jpg",
+      "media/2026-12-08-post-2.jpg",
+      "media/2026-12-08-post-3.jpg"
+    ],
+    "cards": [
+      "Two of Wands"
+    ]
+  },
+  {
+    "id": "2026-12-08-story",
+    "type": "story",
+    "publish_at": "2026-12-08T13:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "",
+    "media": [
+      "media/2026-12-08-story.jpg"
+    ],
+    "cards": [
+      "Death"
+    ]
+  },
+  {
+    "id": "2026-12-09-reel-single",
+    "type": "reel",
+    "publish_at": "2026-12-09T23:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "Today brings a beautiful opportunity to reconnect with what truly excites you. Trust your inner spark and take things one gentle step at a time.\n\nTarot is for reflection and entertainment purposes only.\n\n#tarot #cardoftheday #dailyguidance #intuition #mindfulness #innergrowth #inspiration #gentlereminder #tarotreading #tarotcards #tarotcommunity #spirituality",
+    "media": [
+      "media/2026-12-09-reel-single.mp4"
+    ],
+    "cards": [
+      "Ace of Wands"
+    ]
+  },
+  {
+    "id": "2026-12-09-story",
+    "type": "story",
+    "publish_at": "2026-12-09T13:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "",
+    "media": [
+      "media/2026-12-09-story.jpg"
+    ],
+    "cards": [
+      "The Star"
+    ]
+  },
+  {
+    "id": "2026-12-10-post",
+    "type": "carousel",
+    "publish_at": "2026-12-10T17:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "Sometimes growth requires us to look backward just for a moment to tie up loose ends. How are you honoring your own pace today?\n\nTarot is for reflection and entertainment purposes only.\n\n#tarot #theworld #tarotreading #innerwork #gentleguidance #mindfulgrowth #reflection #tarotcommunity #tarotcards #spirituality #cardoftheday #pickacard",
+    "media": [
+      "media/2026-12-10-post-1.jpg",
+      "media/2026-12-10-post-2.jpg",
+      "media/2026-12-10-post-3.jpg"
+    ],
+    "cards": [
+      "The World (Reversed)"
+    ]
+  },
+  {
+    "id": "2026-12-10-story",
+    "type": "story",
+    "publish_at": "2026-12-10T13:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "",
+    "media": [
+      "media/2026-12-10-story.jpg"
+    ],
+    "cards": [
+      "Two of Pentacles (Reversed)"
+    ]
+  },
+  {
+    "id": "2026-12-11-reel-pile",
+    "type": "reel",
+    "publish_at": "2026-12-11T23:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "Guidance is always waiting when we slow down to listen. Let these cards offer a soft reflection for your journey today.\n\nTarot is for reflection and entertainment purposes only.\n\n#tarotreading #gentleguidance #intuition #mindfulness #dailyreflection #innerwisdom #tarotcommunity #selfcare #tarot #tarotcards #spirituality #cardoftheday",
+    "media": [
+      "media/2026-12-11-reel-pile.mp4"
+    ],
+    "cards": [
+      "Eight of Swords (Reversed)",
+      "The Moon",
+      "Six of Pentacles"
+    ]
+  },
+  {
+    "id": "2026-12-11-story",
+    "type": "story",
+    "publish_at": "2026-12-11T13:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "",
+    "media": [
+      "media/2026-12-11-story.jpg"
+    ],
+    "cards": [
+      "Four of Swords"
+    ]
+  },
+  {
+    "id": "2026-12-12-post",
+    "type": "carousel",
+    "publish_at": "2026-12-12T17:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "The Seven of Swords gently reminds us that navigating complex situations takes both strategy and self-compassion. How can you approach your current challenges with a clearer, more intentional mindset today?\n\nTarot is for reflection and entertainment purposes only.\n\n#tarotwisdom #sevendefswords #gentleguidance #tarotforgrowth #reflectivepractice #mindfulshift #innerstrategy #tarotcommunity #tarot #tarotreading #tarotcards #spirituality",
+    "media": [
+      "media/2026-12-12-post-1.jpg",
+      "media/2026-12-12-post-2.jpg",
+      "media/2026-12-12-post-3.jpg"
+    ],
+    "cards": [
+      "Seven of Swords"
+    ]
+  },
+  {
+    "id": "2026-12-12-story",
+    "type": "story",
+    "publish_at": "2026-12-12T13:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "",
+    "media": [
+      "media/2026-12-12-story.jpg"
+    ],
+    "cards": [
+      "Temperance"
+    ]
+  },
+  {
+    "id": "2026-12-13-reel-single",
+    "type": "reel",
+    "publish_at": "2026-12-13T23:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "Emotions ebb and flow, and every pause is an invitation to realign with your inner peace. Be gentle with yourself as you navigate these quiet waters today.\n\nTarot is for reflection and entertainment purposes only.\n\n#tarotreading #dailytarot #mindfulness #innerpeace #emotionalwellbeing #gentleguidance #selfreflection #kingofcups #tarot #tarotcards #tarotcommunity #spirituality",
+    "media": [
+      "media/2026-12-13-reel-single.mp4"
+    ],
+    "cards": [
+      "King of Cups (Reversed)"
+    ]
+  },
+  {
+    "id": "2026-12-13-story",
+    "type": "story",
+    "publish_at": "2026-12-13T13:00:00+00:00",
+    "status": "scheduled",
+    "attempts": 0,
+    "caption": "",
+    "media": [
+      "media/2026-12-13-story.jpg"
+    ],
+    "cards": [
+      "Four of Wands"
+    ]
   }
 ]
